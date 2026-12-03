@@ -1,12 +1,12 @@
 # SpendWise – Personal Expense and Budget Analyzer
 
-A menu-driven Python application developed as a Computational Thinking and Programming mini project at Bennett University. SpendWise helps users record income and expenses, review monthly spending, compare category-wise expenses against budgets, and generate simple reports.
+A menu driven Python application developed as a Computational Thinking and Programming mini project at Bennett University. SpendWise helps users record income and expenses, review monthly spending, compare category wise expenses against budgets, and generate simple reports.
 
 ## Current implemented features
 - Record income and expenses with dates, categories, amounts, and notes
 - Store transactions and category budgets in CSV files
-- View monthly income, expenditure, savings, category shares, and highest-spending category
-- Check category-wise budgets and receive rule-based alerts
+- View monthly income, expenditure, savings, category shares, and highest spending category
+- Check categorywise budgets and receive rule based alerts
 - Validate positive numeric amounts, category choices, and YYYY-MM month input
 
 ## Requirements
@@ -36,4 +36,4 @@ The CSV files contain sample demonstration data. Back them up before experimenti
 - Academic year: 2026–27
 
 ## Acknowledgements
-Python documentation, learning resources, and AI tools were consulted during development. External assistance should be acknowledged according to course instructions.
+Python documentation, learning resources, and AI tools were consulted during development. 
